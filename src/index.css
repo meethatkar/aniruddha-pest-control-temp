@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@import 'remixicon/fonts/remixicon.css';
+*{
+  /* background-color: rgb(74, 74, 74); */
+  /* color: rgb(227, 227, 227); */
+}
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
